@@ -1,0 +1,46 @@
+# Development files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Distribution
+build/
+dist/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Documentation (keep only essential)
+TIME_MACHINE_README.md
+FINAL_SUMMARY.md
+DEPLOY.md
+
+# Git
+.git/
+.gitignore
+
+# Test files (users don't need these in the package)
+test_server.py

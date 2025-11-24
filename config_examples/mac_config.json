@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "clayboard": {
+      "command": "/REPLACE/WITH/YOUR/ABSOLUTE/PATH/clipboard-mcp/run_server.sh"
+    }
+  }
+}

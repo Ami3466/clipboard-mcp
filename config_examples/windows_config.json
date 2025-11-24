@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "clayboard": {
+      "command": "C:\\REPLACE\\WITH\\YOUR\\ABSOLUTE\\PATH\\clipboard-mcp\\run_server.bat"
+    }
+  }
+}

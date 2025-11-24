@@ -1,0 +1,58 @@
+{
+  "name": "clipboard-mcp",
+  "version": "1.0.0",
+  "description": "A minimalist, production-ready Model Context Protocol server that gives Claude Desktop seamless access to your system clipboard with automatic history tracking",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "clipboard",
+    "clipboard-manager",
+    "clipboard-history",
+    "ai-tools",
+    "llm",
+    "anthropic",
+    "fastmcp",
+    "cross-platform"
+  ],
+  "author": "Clayboard MCP Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Ami3466/clipboard-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Ami3466/clipboard-mcp/issues"
+  },
+  "homepage": "https://github.com/Ami3466/clipboard-mcp#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "clipboard_server.py",
+    "run_server.sh",
+    "run_server.bat",
+    "setup_mac.sh",
+    "setup_windows.ps1",
+    "requirements.txt",
+    "README.md",
+    "LICENSE",
+    "CONFIGURATION.md",
+    "config_examples/"
+  ],
+  "scripts": {
+    "test": "python3 test_server.py",
+    "postinstall": "echo '\n✅ clipboard-mcp installed successfully!\n\nNext steps:\n1. Run setup script:\n   macOS/Linux: ./setup_mac.sh\n   Windows: .\\setup_windows.ps1\n2. Restart Claude Desktop completely\n3. Test with: \"What tools do you have access to?\"\n\nFor more info: https://github.com/Ami3466/clipboard-mcp#readme\n'"
+  },
+  "bin": {
+    "clipboard-mcp": "./run_server.sh"
+  },
+  "os": [
+    "darwin",
+    "linux",
+    "win32"
+  ],
+  "dependencies": {},
+  "peerDependencies": {},
+  "devDependencies": {}
+}
