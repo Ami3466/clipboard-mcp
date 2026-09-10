@@ -14,14 +14,12 @@ A minimalist, production-ready Model Context Protocol server that gives Claude D
 
 ### macOS/Linux
 ```bash
-cd clipboard-mcp
-./setup_mac.sh
+git clone https://github.com/Ami3466/clipboard-mcp.git && cd clipboard-mcp && ./setup_mac.sh
 ```
 
 ### Windows
 ```powershell
-cd clipboard-mcp
-.\setup_windows.ps1
+git clone https://github.com/Ami3466/clipboard-mcp.git; cd clipboard-mcp; .\setup_windows.ps1
 ```
 
 **Then:** Restart Claude Desktop completely (Quit and reopen).
